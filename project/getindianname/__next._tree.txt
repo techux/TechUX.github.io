@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/3hxcf0f9_db5q.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"getindianname","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"project","h":64,"c":"$Q2"}]]
+0:{"b":"v4j1rIj8Q3zLysXTtiGzP","t":{"t":{"s":"","h":20,"c":"$Q1"}}}

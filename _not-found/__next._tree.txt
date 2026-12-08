@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/3hxcf0f9_db5q.css","style"]
+:HL["https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"v4j1rIj8Q3zLysXTtiGzP","t":{"t":{"s":"","h":20,"c":"$Q1"}}}

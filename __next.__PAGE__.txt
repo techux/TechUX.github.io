@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/1szi0nblr5omv.js"
+4:I[47257,["$3"],"ClientPageRoot"]
+5:"/_next/static/chunks/2eed3oph3qidu.js"
+6:"/_next/static/chunks/1d_qy4eqthcdy.js"
+7:"/_next/static/chunks/3h613ktfancf9.js"
+8:"/_next/static/chunks/3oeun8d2je244.js"
+9:"/_next/static/chunks/1t-0d4l55eeyj.js"
+a:I[29615,["$3","$5","$6","$7","$8","$9"],"default"]
+d:I[97367,["$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3"],"$14"]
+16:I[27201,["$3"],"IconMark"]
+11:X
+1:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$2","c",{"children":[["$","$L4",null,{"Component":"$a","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@b","$@c"]}}],[["$","script","script-0",{"src":"/_next/static/chunks/2eed3oph3qidu.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1d_qy4eqthcdy.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3h613ktfancf9.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3oeun8d2je244.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/1t-0d4l55eeyj.js","async":true}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$11"}}]]
+0:{"t":{"t":{"s":"","h":20,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Devesh Singh | Full Stack Developer"}],["$","meta","1",{"name":"description","content":"Backend-focused software engineer building scalable APIs and high-performance systems using Node.js, Python, and MongoDB"}],["$","link","2",{"rel":"author","href":"https://devesh.is-a.dev"}],["$","meta","3",{"name":"author","content":"Devesh Singh"}],["$","meta","4",{"name":"keywords","content":"Devesh Singh,Devesh Developer,Devesh Backend Developer,Devesh Varanasi,Devesh Singh Varanasi,Full Stack Developer,Web Developer,React Developer,Next.js Developer,Portfolio,JavaScript Developer,TypeScript,Devesh Singh Full Stack Developer,Next.js Developer Portfolio,React Developer India,Freelance Full Stack Developer,Web Developer Portfolio 2025,TypeScript Developer,Devesh Singh Web Developer,Devesh web developer portfolio,Devesh Singh Next.js Developer,Devesh Singh LinkedIn,Devesh Singh Developer LinkedIn,Devesh Singh GitHub,Devesh Singh Chandigarh University"}],["$","meta","5",{"name":"creator","content":"Devesh Singh"}],["$","meta","6",{"name":"publisher","content":"Devesh Singh"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}],["$","link","9",{"rel":"canonical","href":"https://devesh.is-a.dev"}],["$","link","10",{"rel":"alternate","hrefLang":"en-US","href":"https://devesh.is-a.dev"}],["$","meta","11",{"property":"og:title","content":"Devesh Singh | Full Stack Developer"}],["$","meta","12",{"property":"og:description","content":"Backend-focused software engineer building scalable APIs and high-performance systems using Node.js, Python, and MongoDB"}],["$","meta","13",{"property":"og:url","content":"https://devesh.is-a.dev"}],["$","meta","14",{"property":"og:site_name","content":"Devesh Singh Portfolio"}],["$","meta","15",{"property":"og:locale","content":"en_US"}],["$","meta","16",{"property":"og:image","content":"https://avatars.githubusercontent.com/u/58107305?v=4"}],["$","meta","17",{"property":"og:image:width","content":"1200"}],["$","meta","18",{"property":"og:image:height","content":"630"}],["$","meta","19",{"property":"og:image:alt","content":"Devesh Singh Portfolio"}],["$","meta","20",{"property":"og:type","content":"website"}],["$","meta","21",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","22",{"name":"twitter:creator","content":"@deveshsingh75"}],["$","meta","23",{"name":"twitter:title","content":"Devesh Singh | Full Stack Developer"}],["$","meta","24",{"name":"twitter:description","content":"Backend-focused software engineer building scalable APIs and high-performance systems using Node.js, Python, and MongoDB"}],["$","meta","25",{"name":"twitter:image","content":"https://avatars.githubusercontent.com/u/58107305?v=4"}],["$","link","26",{"rel":"shortcut icon","href":"https://avatars.githubusercontent.com/u/58107305?v=4"}],["$","link","27",{"rel":"icon","href":"/favicon.png"}],["$","link","28",{"rel":"apple-touch-icon","href":"https://avatars.githubusercontent.com/u/58107305?v=4"}],["$","$L16","29",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$11"}},"u":"$@18","b":"v4j1rIj8Q3zLysXTtiGzP"}
+b:{}
+c:"$1:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+f:null
+18:true
+11:300
+11:C
+17:"$undefined"
+10:"$undefined"

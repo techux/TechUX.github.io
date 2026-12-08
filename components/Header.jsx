@@ -54,6 +54,14 @@ const Header = ({ data, scrollToSection, activeSection }) => {
                 {section}
               </button>
             ))}
+            <Link
+              href="/certificate"
+              className={`text-sm font-medium transition-colors hover:text-primary ${
+                activeSection === "certificates" ? "text-primary" : ""
+              }`}
+            >
+              Certificates
+            </Link>
           </nav>
 
           <div className="flex items-center gap-2">
@@ -98,6 +106,17 @@ const Header = ({ data, scrollToSection, activeSection }) => {
                 {section}
               </button>
             ))}
+            <Link
+              href="/certificate"
+              onClick={() => setMenuOpen(false)}
+              className={`w-full py-3 text-left text-sm transition hover:bg-muted ${
+                activeSection === "certificates"
+                  ? "font-medium text-primary"
+                  : ""
+              }`}
+            >
+              Certificates
+            </Link>
           </nav>
         </div>
       </div>

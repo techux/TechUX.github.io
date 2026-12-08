@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import type { Metadata } from "next";
 import {
   Card,
   CardHeader,
@@ -10,28 +11,63 @@ import {
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
-import data from "@/public/data.json";
 import Link from "next/link";
-import Script from "next/script";
+import { getPortfolioData } from "@/lib/portfolio";
 
-const projectsData = data;
+export const revalidate = 300;
+export const dynamicParams = true;
 
-export function generateStaticParams() {
-  return projectsData.projects.map((project) => ({
+export async function generateStaticParams() {
+  const data = await getPortfolioData();
+  return data.projects.map((project) => ({
     slug: project.slug,
   }));
 }
 
-export default function ProjectDetailPage({
+export async function generateMetadata({
   params,
 }: {
-  params: { slug: string };
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const [{ slug }, data] = await Promise.all([params, getPortfolioData()]);
+  const project = data.projects.find((item) => item.slug === slug);
+
+  if (!project) {
+    return { title: "Project not found" };
+  }
+
+  const url = `${data.url}/project/${project.slug}`;
+  return {
+    title: project.title,
+    description: project.description,
+    alternates: { canonical: url },
+    openGraph: {
+      title: `${project.title} | ${data.name}`,
+      description: project.description,
+      url,
+      type: "article",
+      images: project.image
+        ? [{ url: project.image, alt: project.title }]
+        : undefined,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.title} | ${data.name}`,
+      description: project.description,
+      images: project.image ? [project.image] : undefined,
+    },
+  };
+}
+
+export default async function ProjectDetailPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
 }) {
-  const project = projectsData.projects.find((p) => p.slug === params.slug);
+  const [{ slug }, data] = await Promise.all([params, getPortfolioData()]);
+  const project = data.projects.find((item) => item.slug === slug);
 
-  console.log(project);
-
-  if (!project) return notFound();
+  if (!project) notFound();
 
   return (
     <section className="py-20 bg-muted/10">
@@ -57,7 +93,7 @@ export default function ProjectDetailPage({
         <Card className="overflow-hidden border border-primary/10">
           {/* <div className="relative w-full h-[260px] sm:h-[380px]">
             <Image
-              src={project.image}
+              src={project.image || "/placeholder.png"}
               alt={project.title}
               fill
               className="object-contain"
@@ -65,7 +101,7 @@ export default function ProjectDetailPage({
             />
           </div> */}
           <Image
-            src={project.image}
+            src={project.image || "/placeholder.png"}
             alt={project.title}
             width={500}
             height={600}
@@ -172,8 +208,7 @@ export default function ProjectDetailPage({
         </div>
       </div>
 
-      <Script
-        id="project-webpage-jsonld"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
@@ -203,7 +238,7 @@ export default function ProjectDetailPage({
                 url: data.url,
               },
             },
-          }),
+          }).replace(/</g, "\\u003c"),
         }}
       />
     </section>

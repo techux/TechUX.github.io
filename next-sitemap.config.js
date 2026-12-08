@@ -2,7 +2,7 @@
 module.exports = {
   siteUrl: "https://devesh.is-a.dev",
   generateRobotsTxt: true,
-  outDir: "out",
+  outDir: "public",
   sitemapSize: 7000,
 
   transform: async (config, path) => {
